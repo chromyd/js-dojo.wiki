@@ -31,7 +31,7 @@ Was passiert ohne await?
 
 # Feedback - Einstellungsfrage
 Welche der Aussagen würdest du zustimmen? (mehrfache Auswahl möglich)\
-a) JavaScript ist eigentlich cooler als Java.\
-b) JavaScript hat nur im Front-End ein Dasein-Grund im Enterprise-Kontext.\
-c) Ich bin ab sofort auf der Suche nach einem JavaScript Projekt.\
-d) Ich mache lieber mit meinem bisherigen Handwerkzeug (Java, Python, C/C++, ...) weiter.
+a) JavaScript hat einige Features, die ich mir in anderen Sprachen (z.B. in Java) wünschen würde.\
+b) Für Enterprise Anwendungen hat JavaScript nur im Front-End eine Daseinsberechtigung.\
+c) Ihr habt meine Neugier geweckt, ich kann es mir vorstellen, zukünftig ein JavaScript Projekt anzunehmen.\
+d) Ich werde vorerst mit meinem bisherigen Handwerkzeug (Java, Python, C/C++, ...) weiter machen.
