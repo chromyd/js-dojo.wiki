@@ -1,5 +1,4 @@
 # Übungen
-## Objekt-orientierte Programmierung
 
 * [Canvas Exercise](https://jsitor.com/prLdQabxk)  
 🇬🇧 implement classes `Rectangle` and `Circle` by extending `Shape` and with suitable `makePath` method
