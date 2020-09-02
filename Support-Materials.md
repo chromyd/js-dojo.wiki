@@ -35,3 +35,6 @@ a) JavaScript hat einige Features, die ich mir in anderen Sprachen (z.B. in Java
 b) Für Enterprise Anwendungen hat JavaScript nur im Front-End eine Daseinsberechtigung.\
 c) Ihr habt meine Neugier geweckt, ich kann es mir vorstellen, zukünftig ein JavaScript Projekt anzunehmen.\
 d) Ich werde vorerst mit meinem bisherigen Handwerkzeug (Java, Python, C/C++, ...) weiter machen.
+
+--
+[Divide into Groups](https://jsitor.com/EugbW9uS1)
