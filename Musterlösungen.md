@@ -8,7 +8,9 @@
 - [Spread operator simplify - Solution](https://jsitor.com/8xN8Lr1ZI)
 - [Destructuring - Solution](https://jsitor.com/vFfStPJUN)
 
-# Objekt-orientierte und parallele Programmierung
+# Objekt-orientierte Programmierung
 - [Canvas Exercise - Solution](https://jsitor.com/sIZVU-g65a)
+
+# Parallele Programmierung
 - [IMDB Revisited - Solution](https://jsitor.com/58nZUzml0G)
 - [IMDB Reloaded - Solution](https://jsitor.com/PCGWGUo6c)
