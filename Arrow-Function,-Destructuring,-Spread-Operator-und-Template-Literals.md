@@ -6,7 +6,7 @@ Erstelle eine möglichst kurze Arrow Function mit dem Namen „textGenerator“ 
 * [Spread Operator](https://jsitor.com/HZXQDxpV7)  
 Rufe die Funktion fillScoreBoard mit den Daten aus dataFields auf. 
 
-* [Spread Operator](https://jsitor.com/uHoSEVnMb)  
+* [Spread Operator](https://jsitor.com/ezraQ8GPN)  
 Vereinfache das zusammenführen der Objekte `obj1` und `obj2` in das Objekt `train` so gut wie möglich. 
 
 * [Destructuring](https://jsitor.com/wpJeXbIru)  
