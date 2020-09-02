@@ -3,7 +3,7 @@
 * [Arrow Function und Template Literals](https://jsitor.com/yGGhkFqlg)  
 Erstelle eine möglichst kurze Arrow Function mit dem Namen „textGenerator“ die den Übergabeparameter um die 3 Zeichen  „+++“ am Anfang und am Ende ergänzt.
 
-* [Spread Operator](https://jsitor.com/3EOYfXzfC)  
+* [Spread Operator](https://jsitor.com/HZXQDxpV7)  
 Rufe die Funktion fillScoreBoard mit den Daten aus dataFields auf. 
 
 * [Spread Operator](https://jsitor.com/uHoSEVnMb)  
