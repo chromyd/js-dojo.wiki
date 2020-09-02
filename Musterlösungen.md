@@ -1,0 +1,14 @@
+# Loose Typing und Scope
+- Loose Typing: "free style" 😉
+- Out-of-Scope: `s/var/let/`
+
+# Arrow Functions, Destructuring, Spread Operator und Template Literals
+- [Arrow function - Solution](https://jsitor.com/YeYVD6F-q)
+- [Spread operator  - Solution](https://jsitor.com/5wCFsxUyf)
+- [Spread operator simplify - Solution](https://jsitor.com/8xN8Lr1ZI)
+- [Destructuring - Solution](https://jsitor.com/vFfStPJUN)
+
+# Objekt-orientierte und parallele Programmierung
+- [Canvas Exercise - Solution](https://jsitor.com/sIZVU-g65a)
+- [IMDB Revisited - Solution](https://jsitor.com/58nZUzml0G)
+- [IMDB Reloaded - Solution](https://jsitor.com/PCGWGUo6c)
