@@ -1,5 +1,4 @@
 # Übungen
-## Parallele Programmierung
 
 * [IMDb Revisited](https://jsitor.com/dPOAUcFOu)  
 In dieser Übung wird eine Abfrage gegen [Open Movie Database API](https://www.omdbapi.com) mit [axios](https://www.npmjs.com/package/axios) gemacht. Deine Aufgabe: ersetze das Promise in der Funktion `imdbQuery` mit `async`/`await`.  
