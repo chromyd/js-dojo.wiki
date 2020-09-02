@@ -8,5 +8,5 @@
 # Hilfe
 [Cheatsheet](https://github.com/true-spirit-dojos/js-dojo/wiki/Cheatsheet)
 
-# Workout-Rooms
-[room[0]](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTYxNWNiNGItMzcwMC00NWFiLTgwMTctNWYyZDJmZmRmMDFi%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%225dc2811e-9f89-4245-9cf3-8c591ffbfc44%22%7d)
+# Hands-On Rooms
+[rooms[0]](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTYxNWNiNGItMzcwMC00NWFiLTgwMTctNWYyZDJmZmRmMDFi%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%225dc2811e-9f89-4245-9cf3-8c591ffbfc44%22%7d)
