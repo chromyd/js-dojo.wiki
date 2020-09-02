@@ -1,6 +1,6 @@
 # Übungen
 
-* [Arrow Function und Template Literals](https://jsitor.com/oWrQdIime)  
+* [Arrow Function und Template Literals](https://jsitor.com/yGGhkFqlg)  
 Erstelle eine möglichst kurze Arrow Function mit dem Namen „textGenerator“ die den Übergabeparameter um die 3 Zeichen  „+++“ am Anfang und am Ende ergänzt.
 
 * [Spread Operator](https://jsitor.com/3EOYfXzfC)  
