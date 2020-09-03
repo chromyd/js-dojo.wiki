@@ -1,6 +1,6 @@
 # Loose Typing und Scope
 - Loose Typing: "free style" 😉
-- Out-of-Scope: `s/var/let/`
+- [Out of Scope - Solution](https://jsitor.com/ZDQVfpW6A)
 
 # Arrow Functions, Destructuring, Spread Operator und Template Literals
 - [Arrow function - Solution](https://jsitor.com/YeYVD6F-q)
